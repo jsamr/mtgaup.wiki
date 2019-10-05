@@ -1,5 +1,7 @@
 Open a terminal, and type `mtgaup`. You should see an installation window inviting you to install the patch after some time:
 
+![Screenshot](https://github.com/jsamr/mtgaup/raw/master/images/mtgaup.png)
+
 ```
 Usage: mtgaup 
 This program, when called with no argument, will do the following:
