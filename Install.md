@@ -2,6 +2,8 @@
 
 [![](https://img.shields.io/npm/v/mtgaup?style=flat-square)](https://www.npmjs.com/package/mtgaup)
 
+*Note: you can update to latest with the same command*
+
 ```
 npm install -g mtgaup
 ```
