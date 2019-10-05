@@ -2,7 +2,7 @@
 
 This program, when called with no argument, will do the following:
 
-1. Scrap the content of a community forum post containing URLs pointing to msp (or msi) binaries.
+1. Fetch a WOTC endpoint containing URLs pointing to latest msp (or msi) binaries.
 2. Download, given user provided options, the preferred binary.
 3. Install the chosen binary with `wine msiexec'.
 
@@ -16,11 +16,11 @@ Open a terminal, and type `mtgaup`. You should see an installation window inviti
 
 ```
   -V, --version                   output the version number
-  -I, --info                      just show available binaries.
-  -D, --download                  just download executable.
-  -p, --patch                     prefer MSP patch to MSI install, if available (default).
-  -i, --install                   prefer MSI install to MSP patch, if available.
-  -d, --download-folder <folder>  specify where you wish to download binaries. Defaults to CWD.
+  -I, --info                      scrap binaries available for download
+  -E, --env-info                  print environment variables information
+  -D, --download                  scrap binaries and download the preferred one
+  -p, --patch                     prefer MSP patch to MSI install, if available (default)
+  -i, --install                   prefer MSI install to MSP patch, if available
+  -d, --download-folder <folder>  specify where you wish to download binaries. Defaults to CWD
   -h, --help                      output usage information
-
 ```
