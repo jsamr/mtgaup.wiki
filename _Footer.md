@@ -1,1 +1,1 @@
-Go to next, [setup](Setup) instructions.
+Found a bug? Report [it here](https://github.com/jsamr/mtgaup/issues).
