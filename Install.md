@@ -16,7 +16,7 @@ make
 make install
 ```
 
-## Instrutions for newbies
+## How to install node and npm (for newbies)
 
 Open a terminal, and type:
 
