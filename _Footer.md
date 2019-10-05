@@ -1,1 +1,1 @@
-Go to next, [setup]() instructions.
+Go to next, [setup](Setup) instructions.
