@@ -1,3 +1,3 @@
-## [Install](Install)
-## [Setup](Setup)
-## [Usage](Usage)
+## [→Install](Install)
+## [→Setup](Setup)
+## [→Usage](Usage)
