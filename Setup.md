@@ -39,6 +39,5 @@ source ~/.bash_profile
 And to test if the values are available:
 
 ```
-echo $MTGA_WINE_PREFIX
+mtgaup --env-info
 ```
-should print the value of the variable.
